@@ -9,7 +9,7 @@
 * [Request Membership](https://github.com/validitylabs/daa/wiki/RequestMembership)
 * Propose and vote
     * [Ordinary Propose](https://github.com/validitylabs/daa/wiki/ProposeAndVote)
-    * [GA Propose](https://github.com/validitylabs/daa/wiki/GAProposal.md)
+    * [GA Propose](https://github.com/validitylabs/daa/wiki/GAProposal)
 * [Architecture](https://github.com/validitylabs/daa/wiki/Architecture)
     * [Smart contracts](https://github.com/validitylabs/daa/wiki/Architecture#smart-contracts)
     * [Functions](https://github.com/validitylabs/daa/wiki/Architecture#functions)

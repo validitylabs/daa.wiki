@@ -40,6 +40,9 @@ The delegate is a special member of the DAAS, while whitelisters do not necessar
 
 The process of requesting membership is illustrated in section [Request Membership](https://github.com/validitylabs/daa/wiki/RequestMembership)
 
+### Proposals
+Members can create proposals regarding the management and investment of the association. There are 
+
 ### Management
 * Setup annual general assembly
 * Enforce emergency general assemly.

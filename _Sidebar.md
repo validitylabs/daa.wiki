@@ -2,13 +2,18 @@
 * [Background](https://github.com/validitylabs/daa/wiki/Home#background)
 * [Legal basis](https://github.com/validitylabs/daa/wiki/Home#legal-basis)
 
+**Setup**
+* [README]
+
 **Process and architecture**
 * [Request Membership](https://github.com/validitylabs/daa/wiki/RequestMembership)
 * [Propose and vote](https://github.com/validitylabs/daa/wiki/ProposeAndVote)
-* [Architecture]
+* [Architecture](https://github.com/validitylabs/daa/wiki/Architecture)
+    * [Smart contracts](https://github.com/validitylabs/daa/wiki/Architecture#smart-contracts)
+    * [Functions](https://github.com/validitylabs/daa/wiki/Architecture#functions)
 
-**Project development**
-* [Future Development]
+**Code development**
+* [Some specs]
 * [Future Development](https://github.com/validitylabs/daa/wiki/FutureDevelopment)
 
 **[Useful links](https://github.com/validitylabs/daa/wiki/UsefulLinks)**

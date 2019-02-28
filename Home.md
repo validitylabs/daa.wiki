@@ -23,22 +23,39 @@ The statute details some blockchain-specific requirements on top of the Swiss Ci
 
 ## Nature of an association
 ### Structure
-It is required to have an association being represented by one natural person (delegate), who holds the office and is eligible to perform certain managerial tasks, which will be detailed in [section management](#management). 
+It is required to have an association being represented by one natural person (delegate), who holds the office and is eligible to perform certain managerial tasks, which will be detailed in section [management](#management). 
+
 At least two whitelisters are needed to facilite the process of accepting new members in the association.
 
 ### Membership
 Each membership application needs to be examined and validated by two different whitelisters before joining the association.
 Membership is only effective upon a successful payment of the membership fee.
 If a yearly contribution (membership fee) is not settle, member losts their membership privilege.
+
 The delegate is a special member of the DAAS, while whitelisters do not necessarily need to be part of the association. They could be independant KYC provider.
+
+<p align="center">
+    <img src="https://imgur.com/a/84GRjKD" width="350" alt="Membership structure of the DAAS consists of one delegate and at least two whitelisters. The delegate should be a member of the association. While whitelisters do not necessarily need to be so. " title="Membership structure of the DAAS">
+</p>
+
+To request membership, the prospective member needs to call `requestMembership()` function.
+
+<p align="center">
+    <img src="https://imgur.com/a/xLoSDGo" width="350">
+</p>
+
+When the transaction is sucessful, whitelisters can start verification process. If the application is accepted, whitelisters can `whitelistApplicant()`:
+
+<p align="center">
+    <img src="https://imgur.com/2tCnGw7" width="500">
+</p>
+
+After two whitelisters approve the application, the account that initiated the membership request is ready to become a new member. The only step left is to pay the membership fee. It is sufficient for the account to transfer the required minimum amount of cryptocurrency (by default, ETH) along with the `payMembershipFee()` function. 
+
+<p align="center">
+    <img src="https://i.imgur.com/2EmQHKy.png" width="400">
+</p>
 
 ### Management
 * Setup annual general assembly
 * Enforce emergency general assemly.
-
-<p align="center">
-    <img src="https://imgur.com/RyxGfzr" width="350" alt="Membership structure of the DAAS consists of one delegate and at least two whitelisters. The delegate should be a member of the association. While whitelisters do not necessarily need to be so. " title="Membership structure of the DAAS">
-</p>
-
-
-It is represented by one natural person (delegate), who holds the office for x years and is eligible to perform certain managerial tasks including setting annual general assembly (GA) of all members. Members are accepted upon successful whitelisting and payment of membership fee. There should be at least two white-listers who examine membership applications for the DAAS. The delegate is a special member of the DAAS. While whitelisters do not necessarily need to 

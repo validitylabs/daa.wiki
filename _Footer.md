@@ -1,0 +1,1 @@
+Code base and technical description are developped by [Validity Labs](https://validitylabs.org/)

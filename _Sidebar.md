@@ -1,8 +1,12 @@
-**General Infomation**
+**General infomation**
 * [Goal]
 * [Setup]
-**Design and Architecture**
+
+**Design and architecture**
 * [Architecture]
+
 **Project development**
 * [Future Development]
-* [Future Development]( https://github.com/validitylabs/daa/wiki/FutureDevelopment)
+* [Future Development](https://github.com/validitylabs/daa/wiki/FutureDevelopment)
+
+**[Useful links](https://github.com/validitylabs/daa/wiki/UsefulLinks)**

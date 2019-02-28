@@ -35,25 +35,25 @@ If a yearly contribution (membership fee) is not settle, member losts their memb
 The delegate is a special member of the DAAS, while whitelisters do not necessarily need to be part of the association. They could be independant KYC provider.
 
 <p align="center">
-    <img src="https://imgur.com/a/84GRjKD" width="350" alt="Membership structure of the DAAS consists of one delegate and at least two whitelisters. The delegate should be a member of the association. While whitelisters do not necessarily need to be so. " title="Membership structure of the DAAS">
+    <img src="https://imgur.com/a/84GRjKD.png" width="100" alt="Membership structure of the DAAS consists of one delegate and at least two whitelisters. The delegate should be a member of the association. While whitelisters do not necessarily need to be so. " title="Membership structure of the DAAS">
 </p>
 
 To request membership, the prospective member needs to call `requestMembership()` function.
 
 <p align="center">
-    <img src="https://imgur.com/a/xLoSDGo" width="350">
+    <img src="https://imgur.com/a/xLoSDGo.png" width="100">
 </p>
 
 When the transaction is sucessful, whitelisters can start verification process. If the application is accepted, whitelisters can `whitelistApplicant()`:
 
 <p align="center">
-    <img src="https://imgur.com/2tCnGw7" width="500">
+    <img src="https://imgur.com/2tCnGw7.png" width="150">
 </p>
 
 After two whitelisters approve the application, the account that initiated the membership request is ready to become a new member. The only step left is to pay the membership fee. It is sufficient for the account to transfer the required minimum amount of cryptocurrency (by default, ETH) along with the `payMembershipFee()` function. 
 
 <p align="center">
-    <img src="https://i.imgur.com/2EmQHKy.png" width="400">
+    <img src="https://i.imgur.com/2EmQHKy.png" width="125">
 </p>
 
 ### Management

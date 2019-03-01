@@ -15,7 +15,7 @@
     * [Functions](https://github.com/validitylabs/daa/wiki/Architecture#functions)
 
 **Code development**
-* [Some specs]
+* Technical specifications
 * [Future Development](https://github.com/validitylabs/daa/wiki/FutureDevelopment)
 
 **[Useful links](https://github.com/validitylabs/daa/wiki/UsefulLinks)**

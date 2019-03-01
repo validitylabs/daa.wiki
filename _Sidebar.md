@@ -3,7 +3,7 @@
 * [Legal basis](https://github.com/validitylabs/daa/wiki/Home#legal-basis)
 
 **Setup**
-* [README]
+* [README](https://github.com/validitylabs/daa)
 
 **Process and architecture**
 * [Request Membership](https://github.com/validitylabs/daa/wiki/RequestMembership)

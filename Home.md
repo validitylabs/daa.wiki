@@ -43,6 +43,22 @@ The process of requesting membership is illustrated in section [Request Membersh
 ### Proposals
 Members can create proposals regarding the management and investment of the association. There are 
 
+### General Assembly
+
+There are two types of General Assembly (GA). 
+One is the ordinary GA, set by the delegate, which includes annual general assembly and planned general assembly for specific topics. 
+The other one is the extraordinary GA, set by a proposal. 
+Such a proposal should be initiated by any member in case of emergency and voted by all members. 
+
+#### Steps to set up an extraordinary GA
+
+We need to call the *setProposalToGA* first, so that the special proposals are set with an apropiate starting and closing time.
+
+1. Delegate candidancy proposal (if exists):
+   Each candidate is represented by one proposal. Therefore, all the candidancy propsals need to be open at the same time, so that members can choose which to vote for.
+
+2. If the election for the new delegate needs multiple rounds. The round is then set to the end of the scheduled GA. If the current GA is fully booked, the GA is automatically extended upon request. 
+
 ### Management
 * Setup annual general assembly
 * Enforce emergency general assemly.

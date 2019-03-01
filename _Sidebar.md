@@ -1,4 +1,4 @@
-**General infomation**
+**[General infomation](https://github.com/validitylabs/daa/wiki/Home)**
 * [Background](https://github.com/validitylabs/daa/wiki/Home#background)
 * [Legal basis](https://github.com/validitylabs/daa/wiki/Home#legal-basis)
 

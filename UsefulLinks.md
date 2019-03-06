@@ -4,7 +4,7 @@
 * SEED 2019, Davos
 To be updated
 * EthCC 2019, Paris
-Presentation at [EthCC 2019](https://ethcc.io/) (March 5) is [here](files/DAA_presentation_ETHCC_QianchenYu "EthCC presentation on the DAA").
+Presentation at [EthCC 2019](https://ethcc.io/) (March 5) is [here](files/DAA_presentation_ETHCC_QianchenYu.pdf "EthCC presentation on the DAA").
 Video will be uploaded once it's available.
 
 # References
